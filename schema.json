@@ -1,0 +1,240 @@
+{
+  "app": {
+    "id": "sales-ops",
+    "name": "Sales Ops"
+  },
+  "layout": {
+    "container": {
+      "maxWidth": 1200
+    },
+    "row": {
+      "gutter": [
+        16,
+        16
+      ],
+      "wrap": true,
+      "justify": "start",
+      "align": "top"
+    },
+    "defaultCol": {
+      "xs": 24,
+      "sm": 12,
+      "md": 12,
+      "lg": 8,
+      "xl": 6
+    }
+  },
+  "widgets": [
+    {
+      "id": "kpiRevenue",
+      "type": "kpi",
+      "title": "Total Revenue",
+      "value": 1250000000,
+      "format": {
+        "type": "currency",
+        "currency": "IDR"
+      },
+      "icon": "\ud83d\udcb0",
+      "col": {
+        "xs": 24,
+        "sm": 12,
+        "md": 8,
+        "lg": 6,
+        "order": 1
+      }
+    },
+    {
+      "id": "barSales",
+      "type": "chart",
+      "chart": "bar",
+      "title": "Sales by Product",
+      "series": [
+        {
+          "name": "Sales",
+          "data": [
+            320,
+            420,
+            150,
+            280
+          ]
+        }
+      ],
+      "categories": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "options": {
+        "legend": {
+          "show": true
+        }
+      },
+      "col": {
+        "xs": 24,
+        "sm": 24,
+        "md": 16,
+        "lg": 12,
+        "order": 2
+      }
+    },
+    {
+      "id": "lineTrend",
+      "type": "chart",
+      "chart": "line",
+      "title": "Revenue Trend",
+      "series": [
+        {
+          "name": "Revenue",
+          "data": [
+            200,
+            350,
+            420,
+            560,
+            610,
+            720
+          ]
+        }
+      ],
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "options": {
+        "stroke": {
+          "curve": "smooth"
+        }
+      },
+      "col": {
+        "xs": 24,
+        "sm": 24,
+        "md": 16,
+        "lg": 12,
+        "order": 3
+      }
+    },
+    {
+      "id": "donutShare",
+      "type": "chart",
+      "chart": "donut",
+      "title": "Market Share",
+      "series": [
+        45,
+        35,
+        20
+      ],
+      "labels": [
+        "Brand A",
+        "Brand B",
+        "Brand C"
+      ],
+      "options": {
+        "legend": {
+          "position": "bottom"
+        }
+      },
+      "col": {
+        "xs": 24,
+        "sm": 12,
+        "md": 8,
+        "lg": 6,
+        "order": 4
+      }
+    },
+    {
+      "id": "radarKPI",
+      "type": "chart",
+      "chart": "radar",
+      "title": "Ops KPI",
+      "series": [
+        {
+          "name": "Score",
+          "data": [
+            80,
+            65,
+            70,
+            90,
+            75
+          ]
+        }
+      ],
+      "categories": [
+        "Quality",
+        "Speed",
+        "Cost",
+        "Support",
+        "Reliability"
+      ],
+      "col": {
+        "xs": 24,
+        "sm": 12,
+        "md": 8,
+        "lg": 6,
+        "order": 5
+      }
+    },
+    {
+      "id": "tableTx",
+      "type": "table",
+      "title": "Transactions",
+      "columns": [
+        {
+          "dataIndex": "date",
+          "title": "Date",
+          "type": "date"
+        },
+        {
+          "dataIndex": "customer",
+          "title": "Customer"
+        },
+        {
+          "dataIndex": "amount",
+          "title": "Amount",
+          "type": "currency",
+          "currency": "IDR"
+        }
+      ],
+      "data": [
+        {
+          "key": 1,
+          "date": "2025-09-01",
+          "customer": "Andi",
+          "amount": 500000
+        },
+        {
+          "key": 2,
+          "date": "2025-09-02",
+          "customer": "Sari",
+          "amount": 1200000
+        },
+        {
+          "key": 3,
+          "date": "2025-09-03",
+          "customer": "Budi",
+          "amount": 800000
+        }
+      ],
+      "pagination": {
+        "pageSize": 5
+      },
+      "col": {
+        "xs": 24,
+        "order": 6
+      }
+    },
+    {
+      "id": "textNote",
+      "type": "text",
+      "title": "Announcement",
+      "value": "\ud83d\ude80 Q3 revenue naik 15% vs target.",
+      "col": {
+        "xs": 24,
+        "order": 7
+      }
+    }
+  ]
+}
